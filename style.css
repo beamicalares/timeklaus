@@ -1,0 +1,423 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #e6e0d6 0%,
+    #cbbfb1 25%,
+    #b09f90 50%,
+    #94635d 75%,
+    #5A1E1E 100%);
+}
+
+.logo-img img {
+  width: 200px;
+  animation: fadeInDown;
+  animation-duration: 1s;
+}
+
+.logo-img{
+  margin-top: 2px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.logoInfos{
+  margin-top: 2px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.logoInfos img{
+  width: 150px;
+  animation: fadeInDown;
+  animation-duration: 1s;
+}
+
+.texto1{
+  color: #3e2f00;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  font-size: 30px;
+  font-family: "Cinzel", serif;
+  font-weight: 500;
+  animation: fadeInDown;
+  animation-duration: 1.5s;
+}
+
+.texto2{
+  color: #3e2f2c;
+  margin-top: -10px;
+  margin-bottom: 20px;
+  font-size: 30px;
+  font-family: "Cinzel", serif;
+  font-weight: 500;
+  animation: fadeInDown;
+  animation-duration: 3s;
+
+}
+
+.infoNome img{
+  width: 100vh;
+  animation: fadeInDown;
+  animation-duration: 2s;
+}
+
+.infoNome{
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+.baile{
+  margin-top: -100px;
+  display: flex;
+  justify-content: center;
+}
+
+.baile img{
+  width: 50%;
+  animation: fadeInDown;
+  animation-duration: 2s;
+}
+
+
+.menu{
+  margin-top: 30px;
+  color: #3e2f2c;
+  display: flex;
+  justify-content: center;
+  font-size: 30px;
+  font-family: "Cinzel", serif;
+  font-weight: 500;
+  animation: fadeInDown;
+  animation-duration: 2.5s;
+}
+
+.menu ul{
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  gap: 70px;
+}
+
+a{
+  text-decoration: none;
+  color: #3e2f00;
+}
+a:visited{
+  color: #3e2f00;
+}
+
+a:hover{
+  color: #5A0F14 ;
+}
+
+footer{
+  margin-top: 100px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  font-family: "Cinzel", serif;
+  font-weight: 400;
+  animation: fadeInDown;
+  animation-duration: 3s;
+}
+
+.data, .tema, .descricao{
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.data img, .tema img, .descricao img{
+  display: flex;
+  justify-content: center;
+  width: 700px;
+  animation: fadeInDown;
+  animation-duration: 2.5s;
+}
+
+.local{
+  margin-top: 90px;
+  display: flex;
+  justify-content: center;
+}
+
+.local img{
+  width: 800px;
+  animation: fadeInDown;
+  animation-duration: 3s;
+}
+
+.localImgs{
+  margin-top: 50px;
+  display: flex;
+  justify-content:center;
+  flex-direction: row;
+  gap: 50px;
+  animation: fadeInDown;
+  animation-duration: 3s;
+}
+
+.localImgs img{
+  width: 300px;
+  border-radius: 20px;  
+}
+
+.texto3, .texto4, .texto5{
+  color: #3e2f00;
+  margin-left:90px;
+  margin-right: 90px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  font-size: 30px;
+  font-family: "Cinzel", serif;
+  font-weight: 500;
+  animation: fadeInDown;
+  animation-duration: 3s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.menuInfo{
+  text-decoration: underline;
+  text-underline-offset: 20px;
+  margin-top: -10px;
+  margin-bottom: 100px;
+  color: #3e2f2c;
+  display: flex;
+  justify-content: center;
+  font-size: 25px;
+  font-family: "Cinzel", serif;
+  font-weight: 500;
+  animation: fadeInDown;
+  animation-duration: 2.5s;
+}
+
+.menuInfo ul{
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  gap: 70px;
+}
+
+.playl{
+  text-decoration: underline;
+}
+
+.drinks{
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.drinks img{
+  display: flex;
+  justify-content: center;
+  width: 700px;
+  animation: fadeIn;
+  animation-duration: 2.5s;
+}
+
+.adms {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.coluna2 {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.coluna1 {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.adms img {
+  width: 300px;
+  border-radius: 20px;
+}
+
+@media (max-width: 1024px) {
+
+  .logo-img img {
+    width: 160px;
+  }
+
+  .logoInfos img {
+    width: 120px;
+  }
+
+  .texto1,
+  .texto2,
+  .menu {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .infoNome img {
+    width: 90%;
+  }
+
+  .baile {
+    margin-top: -60px;
+  }
+
+  .baile img {
+    width: 70%;
+  }
+
+  .menu ul,
+  .menuInfo ul {
+    gap: 40px;
+  }
+
+  .data img,
+  .tema img,
+  .descricao img,
+  .drinks img {
+    width: 90%;
+  }
+
+  .local img {
+    width: 90%;
+  }
+
+  .localImgs {
+    gap: 30px;
+  }
+
+  .localImgs img {
+    width: 250px;
+  }
+
+  .texto3,
+  .texto4,
+  .texto5 {
+    font-size: 24px;
+    margin-left: 40px;
+    margin-right: 40px;
+    text-align: center;
+  }
+
+  /* ADMS */
+  .adms img {
+    width: 240px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .logo-img img {
+    width: 140px;
+  }
+
+  .logoInfos img {
+    width: 100px;
+  }
+
+  .texto1,
+  .texto2 {
+    font-size: 20px;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .infoNome img {
+    width: 100%;
+  }
+
+  .baile {
+    margin-top: -40px;
+  }
+
+  .baile img {
+    width: 85%;
+  }
+
+  .menu,
+  .menuInfo {
+    font-size: 20px;
+  }
+
+  .menu ul,
+  .menuInfo ul {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .data img,
+  .tema img,
+  .descricao img,
+  .drinks img {
+    width: 95%;
+  }
+
+  .local {
+    margin-top: 60px;
+  }
+
+  .local img {
+    width: 95%;
+  }
+
+  .localImgs {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .localImgs img {
+    width: 90%;
+  }
+
+  .texto3,
+  .texto4,
+  .texto5 {
+    font-size: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: center;
+  }
+
+  footer {
+    margin-top: 60px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  
+  .coluna1,
+  .coluna2 {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .adms img {
+    width: 90%;
+  }
+}
